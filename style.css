@@ -1,0 +1,13 @@
+body{
+    background-color: #eee;
+    text-align: center;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+.container{
+    color: white;
+    padding: 20px;
+    margin-bottom: 40px;
+    background-color: rgb(28, 21, 138);
+}
